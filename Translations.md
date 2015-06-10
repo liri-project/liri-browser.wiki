@@ -12,3 +12,6 @@
 ## Create binaries
 * The tool lrelease is used to create the translation binary files that will be shipped with the application: 
   * Example: `$ /home/user/Qt5.5.0/5.5/gcc_64/bin/lrelease translations/*`
+
+## More information
+More information about Qt's internationalization system can be found here: http://doc.qt.io/qt-5/internationalization.html
