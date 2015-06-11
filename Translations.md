@@ -1,17 +1,29 @@
+# Translating material-browser 
+
 ## Prerequisites
 * You need to have Qt 5.5 installed. If you haven't, download and install it from http://www.qt.io/download-open-source/
 * Follow the installation steps explained here: https://github.com/tim-sueberkrueb/material-browser/#installation
 
 ## Add support for a new language
-* Use the tool lupdate to add new translation files (*.ts)
-  *  Example: `$ /home/user/Qt5.5.0/5.5/gcc_64/bin/lupdate material-browser.pro -ts translations/de_DE.ts`
+Once you have the application installed, you can start adding support for a new language. Just skip this section if you just want to improve existing translations.
+
+Qt comes with the tool lupdate that allows adding new translation files. It should be located at `<path to qt>/<version>/<architecture>/bin`.
+You can use this tool to add new translation files (*.ts):
+
+`$ <path to qt>/<version>/<architecture>/bin/lupdate material-browser.pro -ts translations/<filename>.ts`
+
+As filename choose the name of the locale, with the language and country separated by underbars. Language is always lower case, and country is always upper case (e.g. "en_US").
 
 ## Translate
-* Use the Qt Linguist tool to open the translation files, make your changes and save the file
+In the "bin"-directory of your Qt-Installation you will find a tool called "linguist". Run it and open the translation (*.tr) file of your choice.
+
+## Release your work
+If you want to publish your work you can either create a pull request or drop us a line in our Gitter chatroom (https://gitter.im/tim-sueberkrueb/material-browser). Contributions are greatly appreciated!
 
 ## Create binaries
-* The tool lrelease is used to create the translation binary files that will be shipped with the application: 
-  * Example: `$ /home/user/Qt5.5.0/5.5/gcc_64/bin/lrelease translations/*`
+The tool lrelease is used to create the translation binary files that will be shipped with the application: 
+
+`$ <path to qt>/<version>/<architecture>/bin/lrelease translations/*`
 
 ## More information
 More information about Qt's internationalization system can be found here: http://doc.qt.io/qt-5/internationalization.html
