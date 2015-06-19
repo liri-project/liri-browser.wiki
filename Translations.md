@@ -17,13 +17,13 @@ As filename choose the name of the locale, with the language and country separat
 ## Translate
 In the "bin"-directory of your Qt-Installation you will find a tool called "linguist". Run it and open the translation (*.tr) file of your choice.
 
-## Release your work
-If you want to publish your work you can either create a pull request or drop us a line in our Gitter chatroom (https://gitter.im/tim-sueberkrueb/material-browser). Contributions are greatly appreciated!
-
 ## Create binaries
 The tool lrelease is used to create the translation binary files that will be shipped with the application: 
 
 `$ <path to qt>/<version>/<architecture>/bin/lrelease translations/*`
+
+## Release your work
+If you want to publish your work you can either create a pull request or drop us a line in our Gitter chatroom (https://gitter.im/tim-sueberkrueb/material-browser). Contributions are greatly appreciated!
 
 ## More information
 More information about Qt's internationalization system can be found here: http://doc.qt.io/qt-5/internationalization.html
