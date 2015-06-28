@@ -9,11 +9,19 @@
 Once you have the application installed, you can start adding support for a new language. Just skip this section if you just want to improve existing translations.
 
 Qt comes with the tool lupdate that allows adding new translation files. It should be located at `<path to qt>/<version>/<architecture>/bin`.
+
 You can use this tool to add new translation files (*.ts):
 
 `$ <path to qt>/<version>/<architecture>/bin/lupdate material-browser.pro -ts translations/<filename>.ts`
 
 As filename choose the name of the locale, with the language and country separated by underbars. Language is always lower case, and country is always upper case (e.g. "en_US").
+
+Now you need to create a reference to that file in material-browser.pro:
+```
+TRANSLATIONS += translations/de_DE.ts \
+                translations/ru_RU.ts \
+                translations/<filename>.ts
+```
 
 ## Translate
 In the "bin"-directory of your Qt-Installation you will find a tool called "linguist". Run it and open the translation (*.tr) file of your choice.
