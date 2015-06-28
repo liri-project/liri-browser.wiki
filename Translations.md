@@ -2,7 +2,6 @@
 
 ## Prerequisites
 * You need to have Qt 5.5 installed. If you haven't, download and install it from http://www.qt.io/download-open-source/
-  * *Note:* Qt 5.5 is currently in beta state. You can grab it here: http://download.qt.io/development_releases/qt/5.5/5.5.0-beta/
 * Follow the installation steps explained here: https://github.com/tim-sueberkrueb/material-browser/#installation
 
 ## Add support for a new language
