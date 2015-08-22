@@ -23,7 +23,7 @@ TRANSLATIONS += translations/de_DE.ts \
 ```
 
 ## Translate
-In the "bin"-directory of your Qt-Installation you will find a tool called "linguist". Run it and open the translation (*.tr) file of your choice.
+In the "bin"-directory of your Qt-Installation you will find a tool called "linguist". Run it and open the translation (*.ts) file of your choice.
 
 ## Create binaries
 The tool lrelease is used to create the translation binary files that will be shipped with the application: 
