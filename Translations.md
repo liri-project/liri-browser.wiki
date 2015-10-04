@@ -1,4 +1,4 @@
-# Translating material-browser 
+# Translating liri-browser 
 
 ## Prerequisites
 * You need to have Qt 5.5 installed. If you haven't, download and install it from http://www.qt.io/download-open-source/
