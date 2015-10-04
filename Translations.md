@@ -2,7 +2,7 @@
 
 ## Prerequisites
 * You need to have Qt 5.5 installed. If you haven't, download and install it from http://www.qt.io/download-open-source/
-* Follow the installation steps explained here: https://github.com/tim-sueberkrueb/material-browser/#installation
+* Follow the installation steps explained here: https://github.com/liri-browser/liri-browser/#installation
 
 ## Add support for a new language
 Once you have the application installed, you can start adding support for a new language. Just skip this section if you just want to improve existing translations.
@@ -31,7 +31,7 @@ The tool lrelease is used to create the translation binary files that will be sh
 `$ <path to qt>/<version>/<architecture>/bin/lrelease translations/*`
 
 ## Release your work
-If you want to publish your work you can either create a pull request or drop us a line in our Gitter chatroom (https://gitter.im/tim-sueberkrueb/material-browser). Contributions are greatly appreciated!
+If you want to publish your work you can either create a pull request or drop us a line in our Gitter chatroom (https://gitter.im/liri-browser/liri-browser). Contributions are greatly appreciated!
 
 ## More information
 More information about Qt's internationalization system can be found here: http://doc.qt.io/qt-5/internationalization.html
