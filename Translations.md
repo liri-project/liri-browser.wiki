@@ -11,11 +11,11 @@ Qt comes with the tool lupdate that allows adding new translation files. It shou
 
 You can use this tool to add new translation files (*.ts):
 
-`$ <path to qt>/<version>/<architecture>/bin/lupdate material-browser.pro -ts translations/<filename>.ts`
+`$ <path to qt>/<version>/<architecture>/bin/lupdate liri-browser.pro -ts translations/<filename>.ts`
 
 As filename choose the name of the locale, with the language and country separated by underbars. Language is always lower case, and country is always upper case (e.g. "en_US").
 
-Now you need to create a reference to that file in material-browser.pro:
+Now you need to create a reference to that file in liri-browser.pro:
 ```
 TRANSLATIONS += translations/de_DE.ts \
                 translations/ru_RU.ts \
